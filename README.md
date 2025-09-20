@@ -1,2 +1,5 @@
 # Ejercicios-en-grupo
--Laura Sanabria
+Laura Sanabria 
+Jarid Ojeda
+Ana Garcia
+
